@@ -5,13 +5,12 @@
   "description": "Run Google Ads, Meta (Facebook, Instagram), TikTok, and LinkedIn ads from Cursor: launch campaigns, analyze performance, spy on 1M+ competitor ads, generate creatives.",
   "author": {
     "name": "AdKit",
-    "email": "contact@adkit.so",
-    "url": "https://adkit.so"
+    "email": "contact@adkit.so"
   },
   "homepage": "https://adkit.so",
   "repository": "https://github.com/adkit/ads-mcp",
   "license": "MIT",
-  "icon": "./assets/logo.png",
+  "logo": "assets/logo.png",
   "keywords": [
     "google ads",
     "meta ads",
