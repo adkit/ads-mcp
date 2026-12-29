@@ -5,8 +5,8 @@ description: >
   asks about campaign results, ROAS, ad spend, CTR, conversions, search terms,
   negative keywords, ad fatigue, budget pacing, delivery issues, or wants to
   diagnose why ads aren't spending. Also use for Google search term reports
-  and keyword performance analysis. Not for creating campaigns, browsing
-  competitor ads, or generating creatives.
+  and keyword performance analysis. Not for creating campaigns or browsing
+  competitor ads.
 ---
 
 # Analyze Performance

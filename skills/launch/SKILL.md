@@ -4,8 +4,8 @@ description: >
   Launch ad campaigns on connected platforms. Use when the user wants to create
   a new campaign, set up targeting, configure ads, upload media, duplicate
   campaigns, or go live with new ads. All creations produce drafts that require
-  explicit user approval before publishing. Not for performance analysis,
-  competitor research, or AI creative generation.
+  explicit user approval before publishing. Not for performance analysis
+  or competitor research.
 ---
 
 # Launch Campaign
@@ -58,7 +58,7 @@ adkit_manage platform: "<platform>" entity: "media" action: "upload" params: { s
 
 ### Bulk media upload
 
-For multiple creatives, repeat the upload flow for each file. Each upload returns a separate media ID. Then create one ad per media ID referencing the same ad group.
+For several images or videos, repeat the upload flow for each file. Each upload returns a separate media ID. Then create one ad per media ID referencing the same ad group.
 
 ## 4. Review and publish
 

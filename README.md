@@ -19,7 +19,7 @@ It works with Meta (Facebook and Instagram), Google, TikTok, LinkedIn, Reddit, M
 
 ## What it connects to and sends
 
-The plugin contains instructions and one remote MCP server, `https://mcp.adkit.so/api/mcp/core`. It runs no code on your computer.
+The plugin contains instructions and one remote MCP server, `https://mcp.adkit.so/api/mcp/core`. It runs no code on your computer and has no image or video generation: you upload your own media.
 
 - Your requests go to AdKit, which calls the ad platforms you connected.
 - Changes are saved as AdKit drafts unless you ask Claude to publish them. Publishing sends a change live and can start or change ad spend.
